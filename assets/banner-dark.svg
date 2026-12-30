@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="860" height="270" role="img" aria-labelledby="title">
+<title id="title">Syahvan Alviansyah, AI engineer. I build LLM tools and computer vision systems.</title>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace}
+.n{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-weight:800}
+.box{stroke-dasharray:1640;animation:draw 1s ease-out .2s both}
+.lab{animation:show .2s linear 1.1s both}
+.t{animation:show .01s linear both}
+.cur{animation:show .01s linear 3s both,blink 1s steps(1) 3s 6}
+@keyframes draw{from{stroke-dashoffset:1640}to{stroke-dashoffset:0}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="d" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.2" fill="#21262d"/></pattern></defs>
+<rect x=".5" y=".5" width="859" height="269" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="1" y="1" width="858" height="268" rx="12" fill="url(#d)"/>
+<text class="n" x="430" y="134" text-anchor="middle" font-size="66" fill="#f0f6fc" textLength="660" lengthAdjust="spacingAndGlyphs">Syahvan Alviansyah</text>
+<rect class="box" x="70" y="62" width="720" height="100" fill="none" stroke="#3fb950" stroke-width="2"/>
+<g class="lab"><path d="M70 80V62H88M790 80V62H772M70 144V162H88M790 144V162H772" fill="none" stroke="#3fb950" stroke-width="6"/>
+<rect x="67" y="31" width="196" height="30" fill="#3fb950"/>
+<text class="m" x="77" y="52" font-size="18" font-weight="600" fill="#04260f" textLength="176" lengthAdjust="spacingAndGlyphs">ai_engineer 0.99</text></g>
+<g class="t" style="animation-delay:1.50s"><rect x="62" y="196" width="16" height="38" fill="#1f3a5f"/><text class="m" x="62" y="223" font-size="26" fill="#f0f6fc" textLength="16" lengthAdjust="spacingAndGlyphs">I</text></g>
+<g class="t" style="animation-delay:1.66s"><rect x="78" y="196" width="96" height="38" fill="#4a2d5c"/><text class="m" x="94" y="223" font-size="26" fill="#f0f6fc" textLength="80" lengthAdjust="spacingAndGlyphs">build</text></g>
+<g class="t" style="animation-delay:1.82s"><rect x="174" y="196" width="64" height="38" fill="#1d4a35"/><text class="m" x="190" y="223" font-size="26" fill="#f0f6fc" textLength="48" lengthAdjust="spacingAndGlyphs">LLM</text></g>
+<g class="t" style="animation-delay:1.98s"><rect x="238" y="196" width="96" height="38" fill="#5a3a1c"/><text class="m" x="254" y="223" font-size="26" fill="#f0f6fc" textLength="80" lengthAdjust="spacingAndGlyphs">tools</text></g>
+<g class="t" style="animation-delay:2.14s"><rect x="334" y="196" width="64" height="38" fill="#5a2536"/><text class="m" x="350" y="223" font-size="26" fill="#f0f6fc" textLength="48" lengthAdjust="spacingAndGlyphs">and</text></g>
+<g class="t" style="animation-delay:2.30s"><rect x="398" y="196" width="144" height="38" fill="#1f3a5f"/><text class="m" x="414" y="223" font-size="26" fill="#f0f6fc" textLength="128" lengthAdjust="spacingAndGlyphs">computer</text></g>
+<g class="t" style="animation-delay:2.46s"><rect x="542" y="196" width="112" height="38" fill="#4a2d5c"/><text class="m" x="558" y="223" font-size="26" fill="#f0f6fc" textLength="96" lengthAdjust="spacingAndGlyphs">vision</text></g>
+<g class="t" style="animation-delay:2.62s"><rect x="654" y="196" width="128" height="38" fill="#1d4a35"/><text class="m" x="670" y="223" font-size="26" fill="#f0f6fc" textLength="112" lengthAdjust="spacingAndGlyphs">systems</text></g>
+<g class="t" style="animation-delay:2.78s"><rect x="782" y="196" width="16" height="38" fill="#5a3a1c"/><text class="m" x="782" y="223" font-size="26" fill="#f0f6fc" textLength="16" lengthAdjust="spacingAndGlyphs">.</text></g>
+<rect class="cur" x="803" y="200" width="3" height="30" fill="#3fb950"/>
+</svg>

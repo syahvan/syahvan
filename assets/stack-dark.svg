@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" role="img" aria-labelledby="title">
+<title id="title">Tech stack. languages: Python, TypeScript, C++. ai: PyTorch, TensorFlow, LangChain, YOLO, OpenCV. apps: Flask, Streamlit, ROS 2, Raspberry Pi. infra: Docker, AWS, Azure, PostgreSQL, MongoDB.</title>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace}
+.p{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:14 200;stroke-dashoffset:15;opacity:0;animation:flow 4s linear infinite}
+.n rect{stroke-opacity:.45}
+.n{animation:fire 4s ease-out infinite}
+@keyframes flow{0%{stroke-dashoffset:14;opacity:1}22%{stroke-dashoffset:-100;opacity:1}23%,100%{stroke-dashoffset:-100;opacity:0}}
+@keyframes fire{0%,30%,100%{filter:none}6%{filter:brightness(1.35)}}
+@media (prefers-reduced-motion:reduce){.p,.n{animation:none}}
+</style>
+<defs><pattern id="d" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.2" fill="#21262d"/></pattern></defs>
+<rect x=".5" y=".5" width="859" height="379" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="1" y="1" width="858" height="378" rx="12" fill="url(#d)"/>
+<path d="M180 154C213.5 154 213.5 96 247 96M180 154C213.5 154 213.5 154 247 154M180 154C213.5 154 213.5 212 247 212M180 154C213.5 154 213.5 270 247 270M180 154C213.5 154 213.5 328 247 328M180 212C213.5 212 213.5 96 247 96M180 212C213.5 212 213.5 154 247 154M180 212C213.5 212 213.5 212 247 212M180 212C213.5 212 213.5 270 247 270M180 212C213.5 212 213.5 328 247 328M180 270C213.5 270 213.5 96 247 96M180 270C213.5 270 213.5 154 247 154M180 270C213.5 270 213.5 212 247 212M180 270C213.5 270 213.5 270 247 270M180 270C213.5 270 213.5 328 247 328M397 96C430 96 430 125 463 125M397 96C430 96 430 183 463 183M397 96C430 96 430 241 463 241M397 96C430 96 430 299 463 299M397 154C430 154 430 125 463 125M397 154C430 154 430 183 463 183M397 154C430 154 430 241 463 241M397 154C430 154 430 299 463 299M397 212C430 212 430 125 463 125M397 212C430 212 430 183 463 183M397 212C430 212 430 241 463 241M397 212C430 212 430 299 463 299M397 270C430 270 430 125 463 125M397 270C430 270 430 183 463 183M397 270C430 270 430 241 463 241M397 270C430 270 430 299 463 299M397 328C430 328 430 125 463 125M397 328C430 328 430 183 463 183M397 328C430 328 430 241 463 241M397 328C430 328 430 299 463 299M613 125C646.5 125 646.5 96 680 96M613 125C646.5 125 646.5 154 680 154M613 125C646.5 125 646.5 212 680 212M613 125C646.5 125 646.5 270 680 270M613 125C646.5 125 646.5 328 680 328M613 183C646.5 183 646.5 96 680 96M613 183C646.5 183 646.5 154 680 154M613 183C646.5 183 646.5 212 680 212M613 183C646.5 183 646.5 270 680 270M613 183C646.5 183 646.5 328 680 328M613 241C646.5 241 646.5 96 680 96M613 241C646.5 241 646.5 154 680 154M613 241C646.5 241 646.5 212 680 212M613 241C646.5 241 646.5 270 680 270M613 241C646.5 241 646.5 328 680 328M613 299C646.5 299 646.5 96 680 96M613 299C646.5 299 646.5 154 680 154M613 299C646.5 299 646.5 212 680 212M613 299C646.5 299 646.5 270 680 270M613 299C646.5 299 646.5 328 680 328" fill="none" stroke="#30363d" stroke-width="1"/>
+<path class="p" pathLength="100" d="M180 154C213.5 154 213.5 96 247 96" stroke="#58a6ff" style="animation-delay:0.00s"/>
+<path class="p" pathLength="100" d="M180 154C213.5 154 213.5 270 247 270" stroke="#58a6ff" style="animation-delay:0.12s"/>
+<path class="p" pathLength="100" d="M180 212C213.5 212 213.5 154 247 154" stroke="#58a6ff" style="animation-delay:0.12s"/>
+<path class="p" pathLength="100" d="M180 212C213.5 212 213.5 328 247 328" stroke="#58a6ff" style="animation-delay:0.24s"/>
+<path class="p" pathLength="100" d="M180 270C213.5 270 213.5 212 247 212" stroke="#58a6ff" style="animation-delay:0.24s"/>
+<path class="p" pathLength="100" d="M397 96C430 96 430 241 463 241" stroke="#d2a8ff" style="animation-delay:1.16s"/>
+<path class="p" pathLength="100" d="M397 154C430 154 430 125 463 125" stroke="#d2a8ff" style="animation-delay:1.16s"/>
+<path class="p" pathLength="100" d="M397 154C430 154 430 299 463 299" stroke="#d2a8ff" style="animation-delay:1.28s"/>
+<path class="p" pathLength="100" d="M397 212C430 212 430 183 463 183" stroke="#d2a8ff" style="animation-delay:1.28s"/>
+<path class="p" pathLength="100" d="M397 270C430 270 430 241 463 241" stroke="#d2a8ff" style="animation-delay:1.40s"/>
+<path class="p" pathLength="100" d="M397 328C430 328 430 125 463 125" stroke="#d2a8ff" style="animation-delay:1.40s"/>
+<path class="p" pathLength="100" d="M397 328C430 328 430 299 463 299" stroke="#d2a8ff" style="animation-delay:1.52s"/>
+<path class="p" pathLength="100" d="M613 125C646.5 125 646.5 154 680 154" stroke="#3fb950" style="animation-delay:2.20s"/>
+<path class="p" pathLength="100" d="M613 125C646.5 125 646.5 328 680 328" stroke="#3fb950" style="animation-delay:2.32s"/>
+<path class="p" pathLength="100" d="M613 183C646.5 183 646.5 212 680 212" stroke="#3fb950" style="animation-delay:2.32s"/>
+<path class="p" pathLength="100" d="M613 241C646.5 241 646.5 96 680 96" stroke="#3fb950" style="animation-delay:2.32s"/>
+<path class="p" pathLength="100" d="M613 241C646.5 241 646.5 270 680 270" stroke="#3fb950" style="animation-delay:1.60s"/>
+<path class="p" pathLength="100" d="M613 299C646.5 299 646.5 154 680 154" stroke="#3fb950" style="animation-delay:1.60s"/>
+<path class="p" pathLength="100" d="M613 299C646.5 299 646.5 328 680 328" stroke="#3fb950" style="animation-delay:1.72s"/>
+<text class="m" x="105" y="42" text-anchor="middle" font-size="18" font-weight="600" fill="#58a6ff">languages</text>
+<g class="n" style="animation-delay:0.0s"><rect x="30" y="135" width="150" height="38" rx="19" fill="#1f3a5f" stroke="#58a6ff" stroke-width="1.5"/><text class="m" x="105" y="160" text-anchor="middle" font-size="17" fill="#f0f6fc">Python</text></g>
+<g class="n" style="animation-delay:0.0s"><rect x="30" y="193" width="150" height="38" rx="19" fill="#1f3a5f" stroke="#58a6ff" stroke-width="1.5"/><text class="m" x="105" y="218" text-anchor="middle" font-size="17" fill="#f0f6fc">TypeScript</text></g>
+<g class="n" style="animation-delay:0.0s"><rect x="30" y="251" width="150" height="38" rx="19" fill="#1f3a5f" stroke="#58a6ff" stroke-width="1.5"/><text class="m" x="105" y="276" text-anchor="middle" font-size="17" fill="#f0f6fc">C++</text></g>
+<text class="m" x="322" y="42" text-anchor="middle" font-size="18" font-weight="600" fill="#d2a8ff">ai</text>
+<g class="n" style="animation-delay:0.8s"><rect x="247" y="77" width="150" height="38" rx="19" fill="#4a2d5c" stroke="#d2a8ff" stroke-width="1.5"/><text class="m" x="322" y="102" text-anchor="middle" font-size="17" fill="#f0f6fc">PyTorch</text></g>
+<g class="n" style="animation-delay:0.8s"><rect x="247" y="135" width="150" height="38" rx="19" fill="#4a2d5c" stroke="#d2a8ff" stroke-width="1.5"/><text class="m" x="322" y="160" text-anchor="middle" font-size="17" fill="#f0f6fc">TensorFlow</text></g>
+<g class="n" style="animation-delay:0.8s"><rect x="247" y="193" width="150" height="38" rx="19" fill="#4a2d5c" stroke="#d2a8ff" stroke-width="1.5"/><text class="m" x="322" y="218" text-anchor="middle" font-size="17" fill="#f0f6fc">LangChain</text></g>
+<g class="n" style="animation-delay:0.8s"><rect x="247" y="251" width="150" height="38" rx="19" fill="#4a2d5c" stroke="#d2a8ff" stroke-width="1.5"/><text class="m" x="322" y="276" text-anchor="middle" font-size="17" fill="#f0f6fc">YOLO</text></g>
+<g class="n" style="animation-delay:0.8s"><rect x="247" y="309" width="150" height="38" rx="19" fill="#4a2d5c" stroke="#d2a8ff" stroke-width="1.5"/><text class="m" x="322" y="334" text-anchor="middle" font-size="17" fill="#f0f6fc">OpenCV</text></g>
+<text class="m" x="538" y="42" text-anchor="middle" font-size="18" font-weight="600" fill="#3fb950">apps</text>
+<g class="n" style="animation-delay:1.6s"><rect x="463" y="106" width="150" height="38" rx="19" fill="#1d4a35" stroke="#3fb950" stroke-width="1.5"/><text class="m" x="538" y="131" text-anchor="middle" font-size="17" fill="#f0f6fc">Flask</text></g>
+<g class="n" style="animation-delay:1.6s"><rect x="463" y="164" width="150" height="38" rx="19" fill="#1d4a35" stroke="#3fb950" stroke-width="1.5"/><text class="m" x="538" y="189" text-anchor="middle" font-size="17" fill="#f0f6fc">Streamlit</text></g>
+<g class="n" style="animation-delay:1.6s"><rect x="463" y="222" width="150" height="38" rx="19" fill="#1d4a35" stroke="#3fb950" stroke-width="1.5"/><text class="m" x="538" y="247" text-anchor="middle" font-size="17" fill="#f0f6fc">ROS 2</text></g>
+<g class="n" style="animation-delay:1.6s"><rect x="463" y="280" width="150" height="38" rx="19" fill="#1d4a35" stroke="#3fb950" stroke-width="1.5"/><text class="m" x="538" y="305" text-anchor="middle" font-size="17" fill="#f0f6fc">Raspberry Pi</text></g>
+<text class="m" x="755" y="42" text-anchor="middle" font-size="18" font-weight="600" fill="#ffa657">infra</text>
+<g class="n" style="animation-delay:2.4s"><rect x="680" y="77" width="150" height="38" rx="19" fill="#5a3a1c" stroke="#ffa657" stroke-width="1.5"/><text class="m" x="755" y="102" text-anchor="middle" font-size="17" fill="#f0f6fc">Docker</text></g>
+<g class="n" style="animation-delay:2.4s"><rect x="680" y="135" width="150" height="38" rx="19" fill="#5a3a1c" stroke="#ffa657" stroke-width="1.5"/><text class="m" x="755" y="160" text-anchor="middle" font-size="17" fill="#f0f6fc">AWS</text></g>
+<g class="n" style="animation-delay:2.4s"><rect x="680" y="193" width="150" height="38" rx="19" fill="#5a3a1c" stroke="#ffa657" stroke-width="1.5"/><text class="m" x="755" y="218" text-anchor="middle" font-size="17" fill="#f0f6fc">Azure</text></g>
+<g class="n" style="animation-delay:2.4s"><rect x="680" y="251" width="150" height="38" rx="19" fill="#5a3a1c" stroke="#ffa657" stroke-width="1.5"/><text class="m" x="755" y="276" text-anchor="middle" font-size="17" fill="#f0f6fc">PostgreSQL</text></g>
+<g class="n" style="animation-delay:2.4s"><rect x="680" y="309" width="150" height="38" rx="19" fill="#5a3a1c" stroke="#ffa657" stroke-width="1.5"/><text class="m" x="755" y="334" text-anchor="middle" font-size="17" fill="#f0f6fc">MongoDB</text></g>
+</svg>
