@@ -18,12 +18,10 @@ I train models too, but my favorite part is the engineering that gets them to pr
 
 <sub>Google Cloud Certified: Associate Cloud Engineer</sub>
 
-<a href="https://open.spotify.com/user/ljg174tbgvcz5giuvfwcv1kh0">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/music-dark.svg" />
-  <img src="./assets/music-light.svg" width="100%" alt="The newest songs from my Spotify playlists: movie and anime scores, and karaoke night" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/predict-dark.svg" />
+  <img src="./assets/predict-light.svg" width="100%" alt="Off the clock, Syahvan most likely picks a smoothie over coffee, wants to go back to Japan, is still awake at 2 AM, is still not over Attack on Titan, and says one more shrine in Zelda: Breath of the Wild" />
 </picture>
-</a>
 
 <sub>And here is what the detector sees in my commit history</sub>
 
