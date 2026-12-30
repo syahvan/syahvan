@@ -1,4 +1,4 @@
-name: Update contribution graph
+name: Update profile panels
 
 on:
   schedule:
@@ -14,11 +14,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/contributions.py "$GITHUB_REPOSITORY_OWNER"
+      - run: python3 scripts/music.py
+        continue-on-error: true # keep the last panel if Spotify is unavailable
       - name: Commit if changed
         run: |
           git add assets
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update contribution graph"
+          git commit -m "Update profile panels"
           git push
