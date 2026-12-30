@@ -13,7 +13,7 @@ I train models too, but my favorite part is the engineering that gets them to pr
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <img src="./assets/stack-light.svg" width="100%" alt="What I work with. Product: TypeScript, Python, Next.js, PostgreSQL. AI systems: agents and MCP, hybrid RAG, evals, guardrails, computer vision. Models: LLM serving, fine-tuning, VLMs, PyTorch. Production: GCP (certified Associate Cloud Engineer), AWS, Kubernetes, Terraform, observability." />
+  <img src="./assets/stack-light.svg" width="100%" alt="What I work with. Engineering: Python, TypeScript, C++, Rust, Next.js, PostgreSQL. AI systems: agents and MCP, hybrid RAG, evals, guardrails, computer vision, ROS 2. Models: LLM serving, fine-tuning, VLMs, PyTorch. Production: GCP (certified Associate Cloud Engineer), AWS, Kubernetes, Terraform, observability." />
 </picture>
 
 <sub>Google Cloud Certified: Associate Cloud Engineer</sub>
